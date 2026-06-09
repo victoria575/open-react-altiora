@@ -176,6 +176,34 @@ export default function ContactPage() {
             ))}
 
             <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
+              <label htmlFor="service" className="form-label">
+                Type of engagement
+              </label>
+              <select id="service" name="service" className="form-input" style={{ appearance: "none", WebkitAppearance: "none" }}>
+                <option value="">— Select —</option>
+                <option value="Strategy Engagement">Strategy Engagement</option>
+                <option value="Advisory Retainer">Advisory Retainer</option>
+                <option value="Embedded Consulting">Embedded Consulting</option>
+                <option value="Not sure yet">Not sure yet</option>
+              </select>
+            </div>
+
+            <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
+              <label htmlFor="market" className="form-label">
+                Market / Region
+              </label>
+              <select id="market" name="market" className="form-input" style={{ appearance: "none", WebkitAppearance: "none" }}>
+                <option value="">— Select —</option>
+                <option value="United States">United States</option>
+                <option value="Gulf Region (UAE / KSA)">Gulf Region (UAE / KSA)</option>
+                <option value="Southeast Asia">Southeast Asia</option>
+                <option value="Europe">Europe</option>
+                <option value="Multiple markets">Multiple markets</option>
+                <option value="Other / Not sure">Other / Not sure</option>
+              </select>
+            </div>
+
+            <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
               <label htmlFor="message" className="form-label">
                 What are you working on?
                 <span style={{ color: "var(--orange)" }}> *</span>
@@ -184,7 +212,7 @@ export default function ContactPage() {
                 id="message"
                 name="message"
                 required
-                rows={6}
+                rows={5}
                 className="form-input"
                 style={{ resize: "vertical" }}
               />

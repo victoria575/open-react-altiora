@@ -368,7 +368,7 @@ export default function Home() {
         >
           <div>
             <div className="eyebrow" style={{ marginBottom: "28px" }}>
-              Founder-led
+              Who you&apos;re working with
             </div>
             <h2
               style={{
@@ -395,8 +395,9 @@ export default function Home() {
               }}
             >
               Altiora is not a firm that sells senior access and delivers junior
-              execution. Victoria leads every engagement directly — bringing
-              fifteen years of cross-border strategy experience to each client.
+              execution. Victoria leads every engagement directly — from the
+              first conversation through final delivery. That is a structural
+              feature, not a marketing claim.
             </p>
             <p
               style={{
@@ -407,16 +408,57 @@ export default function Home() {
                 marginBottom: "40px",
               }}
             >
-              From market entry in emerging economies to repositioning
-              established brands, the work is shaped by close observation,
-              honest analysis, and strategies that hold up in practice.
+              The work draws on fifteen years of strategy across the US, the
+              Gulf, Southeast Asia, and Europe. Different markets reward
+              different playbooks. Understanding which one applies — and why —
+              is where most strategies either hold or fall apart.
             </p>
+
+            {/* Markets strip */}
+            <div
+              style={{
+                display: "flex",
+                gap: "0",
+                flexWrap: "wrap",
+                marginBottom: "32px",
+              }}
+            >
+              {[
+                { market: "United States", flag: "🇺🇸" },
+                { market: "Gulf Region", flag: "🇦🇪" },
+                { market: "Southeast Asia", flag: "🌏" },
+                { market: "Europe", flag: "🇪🇺" },
+              ].map((item, i) => (
+                <div
+                  key={item.market}
+                  style={{
+                    paddingRight: "24px",
+                    marginRight: "24px",
+                    borderRight: i < 3 ? "1px solid var(--borderl)" : "none",
+                  }}
+                >
+                  <p
+                    style={{
+                      fontFamily: "var(--font-dm-mono), monospace",
+                      fontSize: "8px",
+                      letterSpacing: ".2em",
+                      textTransform: "uppercase",
+                      color: "var(--mid)",
+                      lineHeight: 1.6,
+                    }}
+                  >
+                    {item.market}
+                  </p>
+                </div>
+              ))}
+            </div>
+
             <div
               style={{
                 display: "flex",
                 gap: "32px",
                 flexWrap: "wrap",
-                paddingTop: "32px",
+                paddingTop: "24px",
                 borderTop: "1px solid var(--borderl)",
               }}
             >
@@ -455,7 +497,7 @@ export default function Home() {
                 fontStyle: "italic",
                 color: "var(--navy)",
                 lineHeight: 1.5,
-                marginBottom: "24px",
+                marginBottom: "32px",
               }}
             >
               &ldquo;Most strategies fail not because the thinking was wrong
@@ -469,10 +511,14 @@ export default function Home() {
                 letterSpacing: ".2em",
                 textTransform: "uppercase",
                 color: "var(--mid)",
+                marginBottom: "40px",
               }}
             >
               Victoria — Founder, Altiora
             </p>
+            <Link href="/about" className="work-link">
+              About Altiora →
+            </Link>
           </div>
         </div>
       </section>

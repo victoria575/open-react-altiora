@@ -26,6 +26,8 @@ const CREDENTIALS = [
   "Woman-Owned Small Business (Verified)",
   "SAM.gov Registered Contractor",
   "15+ years cross-border strategy",
+  "Markets: US · UAE · Singapore · Europe",
+  "Disciplines: GTM · Operations · AI · Digital",
   "Los Angeles · Miami · New York",
 ];
 
@@ -142,6 +144,21 @@ export default function AboutPage() {
                 marginBottom: "20px",
               }}
             >
+              The work spans fifteen years and four regions — the United States,
+              the Gulf, Southeast Asia, and Europe. That range is not a talking
+              point. It is what allows Altiora to distinguish between a strategy
+              that works in theory and one that works in the specific market,
+              culture, and competitive context a client is actually entering.
+            </p>
+            <p
+              style={{
+                fontFamily: "var(--font-sans)",
+                fontSize: "15px",
+                color: "var(--mid)",
+                lineHeight: 1.8,
+                marginBottom: "20px",
+              }}
+            >
               Altiora works with companies navigating moments that require more
               than execution — expansion into new markets, repositioning under
               pressure, and the organizational shifts that real growth demands.
@@ -154,9 +171,10 @@ export default function AboutPage() {
                 lineHeight: 1.8,
               }}
             >
-              Our clients operate internationally. We understand the difference
-              between a market that looks attractive on a spreadsheet and one
-              that actually works when you enter it.
+              The difference between a market that looks attractive on a
+              spreadsheet and one that actually works when you enter it is
+              almost always a question of understanding. That is what Altiora
+              is built to provide.
             </p>
           </div>
 
