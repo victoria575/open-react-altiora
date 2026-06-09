@@ -122,7 +122,7 @@ export default function Home() {
             and change with strategies built for the realities they operate in.
           </p>
           <div style={{ display: "flex", gap: "24px", flexWrap: "wrap" }}>
-            <Link href="/work" className="btn-navy">
+            <Link href="/services" className="btn-navy">
               See the work →
             </Link>
             <Link href="/contact" className="btn-outline">
@@ -289,7 +289,7 @@ export default function Home() {
                 Results that compound.
               </h2>
             </div>
-            <Link href="/work" className="work-link">
+            <Link href="/services" className="work-link">
               All work →
             </Link>
           </div>

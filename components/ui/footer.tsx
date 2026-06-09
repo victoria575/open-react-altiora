@@ -117,7 +117,7 @@ export default function Footer() {
                 <p className="footer-col-title">Company</p>
                 <ul className="footer-col-list">
                   {[
-                    { label: "Work",     href: "/work" },
+                    { label: "Services", href: "/services" },
                     { label: "About",    href: "/about" },
                     { label: "Articles", href: "/articles" },
                     { label: "Labs",     href: "/labs" },
@@ -166,7 +166,7 @@ export default function Footer() {
             <span className="footer-copy">
               © {new Date().getFullYear()} Altiora Group. All rights reserved.
             </span>
-            <Link href="/privacy" className="footer-privacy">
+            <Link href="/privacy-policy" className="footer-privacy">
               Privacy Policy
             </Link>
           </div>

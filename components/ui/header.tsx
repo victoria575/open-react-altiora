@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 
 const NAV_LINKS = [
-  { label: "Work",     href: "/work" },
+  { label: "Services", href: "/services" },
   { label: "About",    href: "/about" },
   { label: "Articles", href: "/articles" },
 ];
